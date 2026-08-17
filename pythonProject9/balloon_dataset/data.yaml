@@ -1,0 +1,4 @@
+train: C:\Users\LEGION\PycharmProjects\pythonProject9\balloon_dataset\balloon\train
+val: C:\Users\LEGION\PycharmProjects\pythonProject9\balloon_dataset\balloon\val
+nc: 1
+names: ["balloon"]

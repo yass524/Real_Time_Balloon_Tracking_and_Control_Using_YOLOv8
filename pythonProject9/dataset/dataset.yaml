@@ -1,0 +1,8 @@
+path: C:/Users/LEGION/PycharmProjects/pythonProject8/datasets/dataset   # Root dataset folder
+train: dataset/train  # Path to training images
+val:   # Path to validation images
+
+nc: 1  # Number of classes
+names: ["balloon"]  # Class names
+
+
